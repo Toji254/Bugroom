@@ -2,7 +2,9 @@
 
 > **Portfolio snapshot:** A screenshot-driven AI incident assistant that turns a visual bug report into an actionable diagnosis, with a queue-based workflow and visible agent roles.
 >
-> **Status:** Product prototype. It is useful as supporting evidence for my interest in AI-assisted developer tooling, but it is not positioned ahead of my core Web3/security projects.
+> **status:** product prototype; supporting evidence for ai-assisted dev tooling, behind my core bc/sec work.
+>
+> **tags:** `ai | devtools | vision | automation | vibe dev | web3`
 
 
 
